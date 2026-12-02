@@ -23,7 +23,7 @@ export const SCHEMA: string[] = [
     name TEXT NOT NULL,
     slug TEXT NOT NULL UNIQUE,
     description TEXT NOT NULL DEFAULT '',
-    color TEXT NOT NULL DEFAULT '#1F6F6B',
+    color TEXT NOT NULL DEFAULT '#0b57d0',
     meta_title TEXT NOT NULL DEFAULT '',
     meta_description TEXT NOT NULL DEFAULT '',
     sort_order INTEGER NOT NULL DEFAULT 0,

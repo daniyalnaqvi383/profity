@@ -8,16 +8,16 @@ export function ogCard({ title, kicker, siteName, color, meta }: { title: string
         <div style={{ width: 28, height: "100%", background: color, display: "flex" }} />
         <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "space-between", padding: "64px 72px" }}>
           <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-            <div style={{ width: 52, height: 52, borderRadius: 12, background: "#0e5e6f", color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 30, fontWeight: 700 }}>
+            <div style={{ width: 52, height: 52, borderRadius: 12, background: "#0b57d0", color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 30, fontWeight: 700 }}>
               {siteName.charAt(0)}
             </div>
-            <div style={{ fontSize: 32, fontWeight: 700, color: "#15181e", display: "flex" }}>{siteName}</div>
+            <div style={{ fontSize: 32, fontWeight: 700, color: "#0b1426", display: "flex" }}>{siteName}</div>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
             {kicker ? <div style={{ fontSize: 30, color, fontWeight: 700, display: "flex" }}>{kicker}</div> : null}
-            <div style={{ fontSize: size, lineHeight: 1.08, fontWeight: 800, color: "#15181e", letterSpacing: -1.5, display: "flex" }}>{title}</div>
+            <div style={{ fontSize: size, lineHeight: 1.08, fontWeight: 800, color: "#0b1426", letterSpacing: -1.5, display: "flex" }}>{title}</div>
           </div>
-          <div style={{ display: "flex", fontSize: 26, color: "#4a5160" }}>{meta ?? ""}</div>
+          <div style={{ display: "flex", fontSize: 26, color: "#3b475c" }}>{meta ?? ""}</div>
         </div>
       </div>
     ),

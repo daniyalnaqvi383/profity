@@ -1,20 +1,20 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #15181e;
-  --color-ink-2: #4a5160;
-  --color-ink-3: #6b7280;
-  --color-line: #e3e6eb;
-  --color-paper: #ffffff;
-  --color-surface: #f4f6f8;
-  --color-brand: #0e5e6f;
-  --color-brand-ink: #0a4652;
-  --color-brand-soft: #e3f0f2;
-  --color-sun: #f4b942;
-  --color-sun-soft: #fdf3dc;
-  --color-good: #1f7a4d;
-  --color-ok: #b7791f;
-  --color-bad: #c0392b;
+  --color-ink: #0b1426;
+  --color-ink-2: #3b475c;
+  --color-ink-3: #64748b;
+  --color-line: #dce5f0;
+  --color-paper: #f8fbff;
+  --color-surface: #eef4fb;
+  --color-brand: #0b57d0;
+  --color-brand-ink: #083d96;
+  --color-brand-soft: #e0ecff;
+  --color-sun: #34d399;
+  --color-sun-soft: #e6f9ef;
+  --color-good: #15803d;
+  --color-ok: #b45309;
+  --color-bad: #dc2626;
 
   --font-sans: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--font-source-serif), Georgia, "Times New Roman", serif;

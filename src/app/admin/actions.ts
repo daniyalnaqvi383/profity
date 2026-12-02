@@ -265,7 +265,7 @@ export async function saveCategory(_prev: ActionResult | null, fd: FormData): Pr
   if (!name) return { ok: false, message: "Enter a category name." };
   const old = id ? await queryOne<{ slug: string }>(`SELECT slug FROM categories WHERE id = ?`, [id]) : undefined;
   const slug = await uniqueSlug("categories", str(fd.get("slug")) || name, id);
-  const color = /^#[0-9a-f]{6}$/i.test(str(fd.get("color"))) ? str(fd.get("color")) : "#0e5e6f";
+  const color = /^#[0-9a-f]{6}$/i.test(str(fd.get("color"))) ? str(fd.get("color")) : "#0b57d0";
   const vals = [name, slug, str(fd.get("description")), color, str(fd.get("meta_title")), str(fd.get("meta_description")),
     Number(fd.get("sort_order")) || 0, bool(fd.get("show_in_nav"))];
   if (id) {

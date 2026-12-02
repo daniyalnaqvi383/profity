@@ -60,7 +60,7 @@ export default async function Categories({ searchParams }: { searchParams: Promi
               </div>
               <div>
                 <label className={labelCls} htmlFor="color">Colour</label>
-                <input id="color" name="color" type="color" defaultValue={c?.color ?? "#0e5e6f"} className="h-[42px] w-14 cursor-pointer rounded-lg border border-line p-1" />
+                <input id="color" name="color" type="color" defaultValue={c?.color ?? "#0b57d0"} className="h-[42px] w-14 cursor-pointer rounded-lg border border-line p-1" />
               </div>
             </div>
             <div>

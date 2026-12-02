@@ -9,7 +9,7 @@ export async function GET(_req: Request, ctx: { params: Promise<{ slug: string }
     title: post.og_title || post.title,
     kicker: post.category_name ?? undefined,
     siteName: s.siteName,
-    color: post.category_color || "#0e5e6f",
+    color: post.category_color || "#0b57d0",
     meta: [post.author_name, `${post.reading_time} min read`].filter(Boolean).join("  /  "),
   });
 }
