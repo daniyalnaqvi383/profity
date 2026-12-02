@@ -138,15 +138,15 @@ export async function migrate(client: SqlRunner & { batch(stmts: string[], mode:
 }
 
 export const DEFAULT_SETTINGS = {
-  siteName: "Monetizo Blog",
+  siteName: "Profity Blog",
   tagline: "Learn • Work • Earn",
   siteDescription:
-    "Monetizo Blog publishes practical, research-backed guides on marketing, business growth and monetization.",
+    "Profity Blog publishes practical, research-backed guides on marketing, business growth and monetization.",
   siteUrl: "http://localhost:3000",
   titleSeparator: "|",
   defaultOgImage: "/logo.png",
   logoUrl: "/logo.png",
-  organizationName: "Monetizo Blog",
+  organizationName: "Profity Blog",
   organizationLogo: "/logo.png",
   twitterHandle: "",
   facebookUrl: "",

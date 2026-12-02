@@ -14,12 +14,12 @@ export function Logo({
   light?: boolean;
   className?: string;
 }) {
-  const logo = logoUrl || "/brand-logo.png?v=2";
+  const logo = logoUrl || "/brand-logo.png?v=3";
   if (logo) {
     return (
       <Image
         src={logo}
-        alt={name || "Monetizo Blog"}
+        alt={name || "Profity Blog"}
         width={200}
         height={120}
         className={`${className} transition-transform duration-200 hover:scale-[1.03]`}

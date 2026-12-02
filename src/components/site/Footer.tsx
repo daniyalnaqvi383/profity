@@ -17,7 +17,7 @@ export default async function Footer() {
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr] lg:px-8">
         <div>
           <Link href="/" aria-label={`${s.siteName} home`}>
-            <Logo name={s.siteName} logoUrl={s.logoUrl || "/brand-logo.png?v=2"} light className="h-12 sm:h-14 w-auto object-contain" />
+            <Logo name={s.siteName} logoUrl={s.logoUrl || "/brand-logo.png?v=3"} light className="h-12 sm:h-14 w-auto object-contain" />
           </Link>
           <p className="mt-4 max-w-xs text-[0.95rem] leading-relaxed">{s.footerText}</p>
         </div>

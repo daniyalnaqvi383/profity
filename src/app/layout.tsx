@@ -65,12 +65,12 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     icons: {
       icon: [
-        { url: "/favicon-32x32.png?v=2", sizes: "32x32", type: "image/png" },
-        { url: "/icon.png?v=2", sizes: "192x192", type: "image/png" },
-        { url: "/favicon.ico?v=2", sizes: "any" },
+        { url: "/favicon-32x32.png?v=3", sizes: "32x32", type: "image/png" },
+        { url: "/icon.png?v=3", sizes: "192x192", type: "image/png" },
+        { url: "/favicon.ico?v=3", sizes: "any" },
       ],
-      shortcut: "/favicon.ico?v=2",
-      apple: "/apple-touch-icon.png?v=2",
+      shortcut: "/favicon.ico?v=3",
+      apple: "/apple-touch-icon.png?v=3",
     },
     formatDetection: { telephone: false },
   };
